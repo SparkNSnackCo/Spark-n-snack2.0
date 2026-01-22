@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spark N Snack</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #ff7f50; /* fun, bright color */
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .product-showcase {
+            display: flex;
+            justify-content: space-around;
+            padding: 2rem 0;
+        }
+        .product {
+            background: white;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            width: 30%;
+            text-align: center;
+        }
+        .subscription-form {
+            background: white;
+            padding: 1rem;
+            margin: 2rem 0;
+            border: 1px solid #ddd;
+        }
+        .subscription-form input, .subscription-form button {
+            padding: 0.5rem;
+            margin: 0.5rem 0;
+            width: 100%;
+        }
+        .description {
+            background: #fff3e6;
+            padding: 1rem;
+            margin: 2rem 0;
+            border-left: 5px solid #ff7f50;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Spark N Snack</h1>
+    </header>
+    <div class="container">
+        <!-- Company Description -->
+        <section class="description">
+            <h2>About Spark N Snack</h2>
+            <p>
+                At <strong>Spark N Snack</strong>, we believe in sparking joy and creativity in every moment! 
+                Founded by <strong>Gracie and Sabreana</strong>, our mission is to deliver thoughtfully curated subscription boxes 
+                that inspire, uplift, and bring fun into everyday life. Each box is designed to reflect our playful spirit, 
+                faith, and commitment to personal growth. Join us on a journey of discovery, delight, and meaningful connections!
+            </p>
+        </section>
+
+        <!-- Product Showcase -->
+        <section class="product-showcase">
+            <div class="product">
+                <h3>Product 1</h3>
+                <p>Description of product 1.</p>
+            </div>
+            <div class="product">
+                <h3>Product 2</h3>
+                <p>Description of product 2.</p>
+            </div>
+            <div class="product">
+                <h3>Product 3</h3>
+                <p>Description of product 3.</p>
+            </div>
+        </section>
+
+        <!-- Subscription Form -->
+        <section class="subscription-form">
+            <h2>Subscribe Now</h2>
+            <form action="/subscribe" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="address">Shipping Address:</label>
+                <input type="text" id="address" name="address" required>
+                <!-- Placeholder for payment integration -->
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
